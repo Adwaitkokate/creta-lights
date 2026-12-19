@@ -1,2 +1,3 @@
 # SolidCraft CAD assemblies use the .sc extension (not Scala source code).
 *.sc linguist-detectable=false
+*.sc linguist-vendored
