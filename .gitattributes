@@ -1,0 +1,2 @@
+# SolidCraft CAD assemblies use the .sc extension, which Linguist mistakes for Scala.
+*.sc linguist-detectable=false
